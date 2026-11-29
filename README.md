@@ -102,7 +102,7 @@ portfolio/
     └── contact.py          # Contact form (Formspree)
 ```
 
-Each page module exposes a single `render()` function; `app.py` handles sidebar routing and injects the shared CSS.
+
 
 ---
 
