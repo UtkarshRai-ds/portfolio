@@ -23,7 +23,7 @@ Every project below is live, linked to its own repo, and documented with the rea
 ## Projects Featured
 
 ### A/B Testing — From Power Analysis to Production
-- Power analysis (baseline 10%, MDE 2%, α 0.05, power 0.80 → 3,835 users/group) and proportions z-test on real Kaggle e-commerce data
+- Power analysis (baseline 10%, MDE 2%, α 0.05, power 0.80 → 3,835 users/group) and proportions z-test on real Kaggle e-commerce data.
 - Peeking demonstration: false positive rate climbs 5.1% → 14.7% across 5 interim checks.
 - 1,000-experiment Monte Carlo verification — empirical power 0.777 vs theoretical 0.800.
 - 🔗 [Live App](https://ab-testing-project0.streamlit.app/) · [GitHub](https://github.com/UtkarshRai-ds/ab-testing-project)
